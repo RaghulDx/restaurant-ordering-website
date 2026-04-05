@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Grand Spice Restaurant</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+<h1>Grand Spice Restaurant</h1>
+<div class="nav-right">
+<a href="#menu">Menu</a>
+<a href="#cart">Cart</a>
+<button onclick="toggleAdmin()">Admin</button>
+</div>
+</header>
+<section id="menu">
+<h2>Our Menu</h2>
+<div id="menuList"></div>
+</section>
+<section id="cart">
+<h2>Your Cart</h2>
+<p id="cartItems">Cart Empty</p>
+<p id="total">Total: ■0</p>
+</section>
+<section id="admin" style="display:none;">
+<h2>Admin Login</h2>
+<div id="loginBox">
+<input type="text" id="adminUser" placeholder="Username">
+<input type="password" id="adminPass" placeholder="Password">
+<button onclick="login()">Login</button>
+</div>
+<div id="adminPanel" style="display:none;">
+<h3>Add Menu Item</h3>
+<input type="text" id="foodName" placeholder="Food Name">
+<input type="number" id="foodPrice" placeholder="Price">
+<input type="text" id="foodImage" placeholder="Image URL">
+<button onclick="addMenuItem()">Add Item</button>
+</div>
+</section>
+<footer>
+<p>© 2026 Grand Spice Restaurant | 24BCT0048</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html
